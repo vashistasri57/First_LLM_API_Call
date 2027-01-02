@@ -1,13 +1,9 @@
 
-# Prompt Templates for StudyBuddy
-
-
 def explain_concept(topic):
     prompt = f"""
     Explain the topic '{topic}' to a college student.
 
     Follow this format:
-
     1. Definition
     2. Simple explanation
     3. Important points
@@ -21,17 +17,23 @@ def explain_concept(topic):
 
 def quiz_me(topic, num_questions=5):
     prompt = f"""
-    Create a quiz about '{topic}'.
+    Create a beginner-friendly quiz about '{topic}'.
+    Generate {num_questions} multiple-choice questions.
 
-    Generate {num_questions} questions.
+    PART 1: QUESTIONS
+    1. Display all {num_questions} questions first.
+    2. Give four options (A, B, C, D) for each question.
+    3. Do NOT reveal the correct answers here.
+    4. Do NOT include explanations here.
 
-    Include:
-    1. Multiple-choice questions.
-    2. Four options for each question.
-    3. Correct answers.
-    4. A short explanation for each answer.
+    PART 2: ANSWER KEY
+    1. Display the correct answer for each question.
+    2. Give a short explanation for each answer.
 
-    Keep the difficulty beginner-friendly.
+    Important:
+    - Display all questions before the answer key.
+    - Keep the answer key separate at the end.
+    - Use simple, beginner-friendly language.
     """
     return prompt
 
