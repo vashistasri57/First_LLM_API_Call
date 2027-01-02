@@ -2,14 +2,14 @@
 
 **A Context-Aware Generative AI Study Assistant | SkillMe – Week 1 & Week 2**
 
-StudyBuddy is a Python-based, terminal-powered AI study assistant designed to help college students understand technical concepts, practise through quizzes, and revise important topics. Built using the Google Gemini API, it combines prompt engineering, reusable prompt templates, and conversation memory to deliver more structured and context-aware learning experiences.
+StudyBuddy is a Python-based, terminal-powered AI study assistant designed to help college students understand technical concepts, practise through quizzes, and revise important topics. Built using the Google Gemini API, it combines prompt engineering, reusable prompt templates, and conversation memory to deliver structured and context-aware learning experiences.
 
 ## ✨ Features
 
-- 🧠 **Conversation Memory:** Maintains conversation context by retaining the system prompt and the latest 10 conversation messages, allowing meaningful follow-up questions.
-- 📝 **Prompt Engineering:** Uses a carefully designed system prompt to define the assistant's role, behaviour, communication style, and responsibilities.
+- 🧠 **Conversation Memory:** Maintains conversation context by retaining the system prompt and the latest 10 conversation messages.
+- 📝 **Prompt Engineering:** Uses a system prompt to define the assistant's role, behaviour, and communication style.
 - 📚 **Reusable Prompt Templates:** Provides structured templates for concept explanations, quizzes, and topic summaries.
-- 🧩 **Modular Architecture:** Separates prompt instructions, templates, conversation history, and API integration into individual Python files.
+- 🧩 **Modular Architecture:** Separates prompt instructions, templates, conversation history, and API integration.
 - 💬 **Context-Aware Responses:** Understands follow-up questions based on previous conversation history.
 - 🔐 **Secure API Configuration:** Stores the Gemini API key in a local `.env` file excluded from Git.
 - ⚠️ **Error Handling:** Includes basic handling for missing API keys and API request errors.
@@ -18,10 +18,10 @@ StudyBuddy is a Python-based, terminal-powered AI study assistant designed to he
 
 | Command | Description |
 |---|---|
-| `/explain <topic>` | Explains a concept with a definition, key points, practical example, and summary. |
+| `/explain <topic>` | Explains a concept with a definition, key points, example, and summary. |
 | `/quiz <topic>` | Generates beginner-friendly multiple-choice questions with answers and explanations. |
-| `/summary <topic>` | Creates a concise summary for quick revision. |
-| Any other question | Starts a normal context-aware conversation. |
+| `/summary <topic>` | Creates a concise revision summary. |
+| Any other question | Starts a context-aware conversation. |
 | `quit` | Exits the application. |
 
 ## 🛠️ Technologies Used
@@ -191,8 +191,6 @@ The application runs in the terminal and supports concept explanations, quizzes,
 
 **Screenshot:** Add a screenshot of your StudyBuddy application running in the VS Code terminal here.
 
-<!-- Replace this comment with your screenshot after uploading it to the repository. -->
-
 ## 🔮 Future Improvements
 
 - [ ] Interactive quiz scoring and performance evaluation.
@@ -206,8 +204,7 @@ The application runs in the terminal and supports concept explanations, quizzes,
 **Yellala Vashista Sri**  
 B.Tech – Computer Science and Engineering (Data Science)
 
-[GitHub](https://github.com/vashistasri57) · 
-[LinkedIn](https://www.linkedin.com/in/yellalavashista57/)
+[GitHub](https://github.com/vashistasri57) · [LinkedIn](https://www.linkedin.com/in/yellalavashista57/)
 
 *Developed as part of the SkillMe Generative AI Learning Journey.*
 
